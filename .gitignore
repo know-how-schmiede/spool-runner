@@ -1,24 +1,36 @@
-# Godot 4+ specific ignores
-.godot/
-.nomedia
+# --- Spool Runner: Globale .gitignore ---
 
-# Godot-specific ignores
-.import/
-export.cfg
-export_credentials.cfg
+# 1. Godot-spezifische Ordner (rekursiv in allen Unterordnern)
+# Die Doppelsterne (**) sorgen dafür, dass auch 'game/.godot/' gefunden wird.
+**/.godot/
+**/.import/
 
-# Imported translations (automatically generated from CSV files)
-*.translation
-
-# Mono-specific ignores
-.mono/
-data_*/
-mono_crash.*.json
-
-# --- Ergänzung für Spool Runner (iPad Web-Export) ---
-# Wir ignorieren die finalen Export-Dateien im Hauptzweig
-export/
+# 2. Export-Dateien (Web/iPad)
+# Wir ignorieren den Export-Ordner im Root und alle Web-Build-Dateien
+/export/
 *.html
 *.js
 *.wasm
 *.pck
+
+# 3. Quell-Dateien & Backups (Raw Assets)
+# Falls du in /assets_raw arbeitest, kannst du hier temporäre Dateien ignorieren
+**/*.tmp
+**/*.bak
+*.DS_Store
+Thumbs.db
+
+# 4. Godot-Spezifika (aus der offiziellen Vorlage übernommen)
+*.translation
+*.core
+*.mono/
+*.csproj
+*.sln
+*.obj
+*.meta
+
+# 5. Lokale Konfigurationen
+# Verhindert, dass deine persönlichen Editor-Einstellungen geteilt werden
+.vscode/
+.idea/
+export_presets.cfg
