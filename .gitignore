@@ -14,3 +14,11 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+
+# --- Ergänzung für Spool Runner (iPad Web-Export) ---
+# Wir ignorieren die finalen Export-Dateien im Hauptzweig
+export/
+*.html
+*.js
+*.wasm
+*.pck
