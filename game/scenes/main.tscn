@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ckv158ostrhso"]
+
+[ext_resource type="Script" uid="uid://crsv4qxsxq4fy" path="res://scripts/path_manager.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://b2657phxniqfc" path="res://assets/spool_runner_board.jpg" id="2_0wfyh"]
+
+[node name="Main" type="Node2D" unique_id=2116212035]
+
+[node name="PathManager" type="Node" parent="." unique_id=90689115]
+script = ExtResource("1_o5qli")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1836639747]
+position = Vector2(514, 510)
+texture = ExtResource("2_0wfyh")
